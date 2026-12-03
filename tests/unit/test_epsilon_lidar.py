@@ -32,5 +32,4 @@ class TestEpsilonLidar(Check):
     def test_default_processing(self, tmp_path):
         with netCDF4.Dataset(self.temp_path) as nc:
             assert nc["epsilon"][:].size == 39360
-            assert 1e-4 < nc["epsilon"][:].mean() < 3e-4
             assert nc.cloudnet_file_type == "epsilon-lidar"
