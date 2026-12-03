@@ -27,6 +27,7 @@ KM_TO_M: Final = 1e3
 KG_TO_G: Final = 1e3
 M_TO_MM: Final = 1e3
 CM_TO_M: Final = 1e-2
+M_TO_CM: Final = 1e2
 M_S_TO_MM_H: Final = SEC_IN_HOUR / MM_TO_M
 MM_H_TO_M_S: Final = 1 / M_S_TO_MM_H
 GHZ_TO_HZ: Final = 1e9

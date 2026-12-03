@@ -481,6 +481,7 @@ class Plot:
             "r_accum_RT": (multiply, con.M_TO_MM, "mm"),
             "r_accum_NRT": (multiply, con.M_TO_MM, "mm"),
             "cloud_top_height_agl": (multiply, con.M_TO_KM, "Height (km AGL)"),
+            "snow_depth": (multiply, con.M_TO_CM, "cm"),
         }
         conversion_method, conversion, units = units_conversion.get(
             self.sub_plot.variable.name, (multiply, 1, None)
