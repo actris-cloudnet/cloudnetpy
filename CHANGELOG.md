@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.98.1 – 2026-12-15
+
+- Plot snow depth in cm
+
 ## 1.98.0 – 2026-11-26
 
 - Remove `temperature_offset` option from categorize
