@@ -51,6 +51,7 @@ ARM_SITES: Final = {
     "arm-yacanto": ("cor", "M1"),
     "arm-phoenix": ("dst", "M1"),
     "arm-bankhead": ("bnf", "M1"),
+    "summit": ("smt", "X1"),
 }
 
 
