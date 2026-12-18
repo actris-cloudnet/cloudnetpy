@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.98.2 – 2026-12-18
+
+- Update ARM site mapping
+
 ## 1.98.1 – 2026-12-15
 
 - Plot snow depth in cm
